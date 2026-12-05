@@ -88,7 +88,7 @@ export const Background: React.FC = () => {
   );
 };
 
-export function Header({ title, hideFrom }: { title: string; hideFrom: number }) {
+export function Header({ week, episode, hideFrom }: { week: number; episode: number; hideFrom: number }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (frame >= hideFrom) return null;
@@ -132,7 +132,7 @@ export function Header({ title, hideFrom }: { title: string; hideFrom: number })
             transform: `scale(${titleS}) rotate(-2deg)`, whiteSpace: "nowrap",
           }}
         >
-          {title}
+          {`Semaine ${week} · ${episode}/7`}
         </div>
       </div>
     </>

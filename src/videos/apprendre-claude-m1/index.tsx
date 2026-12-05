@@ -343,7 +343,7 @@ export default function ApprendreClaudeM1() {
         </TransitionSeries.Sequence>
       </TransitionSeries>
 
-      <Header title="APPRENDRE CLAUDE #1" hideFrom={meta.durationInFrames} />
+      <Header week={1} episode={1} hideFrom={meta.durationInFrames} />
       <Captions hideFrom={meta.durationInFrames} />
     </AbsoluteFill>
   );
