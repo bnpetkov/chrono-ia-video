@@ -31,7 +31,8 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "check:voice": "node scripts/check-voice-paths.js"
   },
   "allowScripts": {
     "esbuild": false

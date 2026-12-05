@@ -39,7 +39,7 @@ function BeatAudio({ beat }: { beat: number }) {
   const b = beats[beat - 1];
   return (
     <Sequence from={b.start_frame60} durationInFrames={b.frames60} layout="none">
-      <Audio src={staticFile(`voice-cc/beat${beat}.mp3`)} />
+      <Audio src={staticFile(`voice/claude-code/beat${beat}.mp3`)} />
     </Sequence>
   );
 }

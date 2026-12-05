@@ -54,6 +54,14 @@ function BeatAudio({ beat }: { beat: number }) {
   const b = beats[beat - 1];
   return (
     <Sequence from={b.start_frame60} durationInFrames={b.frames60} layout="none">
+      {/* BROKEN ON PURPOSE — do not repoint to voice/m1/. This path already
+          read module 1's narration before the restructure (voice/m1/beat8.mp3
+          is byte-for-byte this path's old beat8: 195,408 bytes, 32.568s), and
+          this episode's own beats.json (8 beats) matches none of those
+          durations (8 vs 10 files; e.g. beat1 4.0s script vs 4.39s audio,
+          beat8 3.48s script vs 32.57s audio). This episode's own voice-over
+          was lost before we touched anything. It cannot be re-rendered until
+          its voice is regenerated from its own beats.json into voice/notebooklm-chrono-ia/. */}
       <Audio src={staticFile(`voice/beat${beat}.mp3`)} />
     </Sequence>
   );

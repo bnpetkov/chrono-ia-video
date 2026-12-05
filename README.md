@@ -27,7 +27,12 @@ npm run dev
 
 **Render video**
 
+Run the voice-path check first — `staticFile()` resolves at render time, so
+neither `remotion compositions` nor a still render catches a broken audio
+path; only an actual video render does, by coming out silent.
+
 ```console
+npm run check:voice
 npx remotion render
 ```
 

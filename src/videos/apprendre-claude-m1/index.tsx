@@ -2,7 +2,7 @@ import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurr
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 
-import { Background, FONT, Header, Captions, INK, PALETTE } from "../../shared/style";
+import { Background, FONT, Header, Captions, INK, PALETTE, CAPTION_TOP } from "../../shared/style";
 import beats from "./beats.json";
 
 // v2 shooting script: real screen recordings drive every beat except the two
@@ -26,6 +26,16 @@ const ACCENT = PALETTE.barFill; // #E3123A
 const MONTSERRAT = `${FONT}, -apple-system, BlinkMacSystemFont, sans-serif`;
 const TRANSITION = linearTiming({ durationInFrames: TRANSITION_FRAMES });
 
+// Beat 8 split and the two text cards all live in this band: just below the
+// header, stopping well above the caption band so neither can ever overlap it.
+const CONTENT_TOP = 460;
+const CONTENT_BOTTOM = 1180;
+if (!(CONTENT_BOTTOM < CAPTION_TOP)) {
+  throw new Error(
+    `apprendre-claude-m1 layout: content bottom (${CONTENT_BOTTOM}) does not clear the caption top (${CAPTION_TOP}).`,
+  );
+}
+
 function FastExit({ durationInFrames, children }: { durationInFrames: number; children: React.ReactNode }) {
   const frame = useCurrentFrame();
   const opacity = interpolate(
@@ -41,17 +51,17 @@ function BeatAudio({ beat }: { beat: number }) {
   const b = beats[beat - 1];
   return (
     <Sequence from={b.start_frame60} durationInFrames={b.frames60} layout="none">
-      <Audio src={staticFile(`voice/beat${beat}.mp3`)} />
+      <Audio src={staticFile(`voice/m1/beat${beat}.mp3`)} />
     </Sequence>
   );
 }
 
 // Below the header (ends ~420px), above the captions (start 1230px).
-function Stage({ children }: { children: React.ReactNode }) {
+function Stage({ children, bottom = 720 }: { children: React.ReactNode; bottom?: number }) {
   return (
     <div
       style={{
-        position: "absolute", top: 460, bottom: 720, left: 0, right: 0,
+        position: "absolute", top: 460, bottom, left: 0, right: 0,
         display: "flex", alignItems: "center", justifyContent: "center",
       }}
     >
@@ -87,11 +97,11 @@ function RecordingPlaceholder({ label, note }: { label: string; note: string }) 
 }
 
 // Word-by-word reveal with per-word color, for the two text-card beats.
-function HighlightText({ parts, fontSize = 46 }: { parts: { text: string; hot?: boolean }[]; fontSize?: number }) {
+function HighlightText({ parts, fontSize = 46, bottom }: { parts: { text: string; hot?: boolean }[]; fontSize?: number; bottom?: number }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   return (
-    <Stage>
+    <Stage bottom={bottom}>
       <div style={{ width: 840, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0.35em 0.4em" }}>
         {parts.map((p, i) => {
           const s = spring({ frame: frame - i * 4, fps, config: { damping: 14, stiffness: 180 } });
@@ -174,7 +184,7 @@ function PromiseCard() {
     { text: "3" }, { text: "min" }, { text: ":" }, { text: "compte" }, { text: "prêt" },
     { text: "et" }, { text: "vraie", hot: true }, { text: "question.", hot: true },
   ];
-  return <HighlightText parts={parts} fontSize={48} />;
+  return <HighlightText parts={parts} fontSize={48} bottom={meta.height - CONTENT_BOTTOM} />;
 }
 
 // BEAT 8 — Bonne pratique: four key words appear one by one, in red.
@@ -184,7 +194,7 @@ function BestPracticeCard() {
   const words = ["destinataire", "but", "ton", "longueur"];
   const headS = spring({ frame, fps, config: { damping: 14 } });
   return (
-    <Stage>
+    <Stage bottom={meta.height - CONTENT_BOTTOM}>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 36 }}>
         <div
           style={{
@@ -292,7 +302,10 @@ export default function ApprendreClaudeM1() {
         {/* 7. La première question — vertical split, vague vs. précis. */}
         <TransitionSeries.Sequence durationInFrames={beats[7].frames60}>
           <FastExit durationInFrames={beats[7].frames60}>
-            <AbsoluteFill style={{ top: 460, bottom: 720, display: "flex", flexDirection: "column" }}>
+            {/* height, not bottom: AbsoluteFill's own default style already sets
+                height:100%, and top+height+bottom together is an over-constrained
+                box where the browser silently drops `bottom` and keeps `height`. */}
+            <AbsoluteFill style={{ top: CONTENT_TOP, height: CONTENT_BOTTOM - CONTENT_TOP, display: "flex", flexDirection: "column" }}>
               <div style={{ position: "relative", flex: 1, background: "#1b1b1b", borderBottom: "2px solid rgba(255,255,255,0.15)" }}>
                 <div style={{ position: "absolute", top: 16, left: 16, background: "#6b6b6b", color: "#fff", fontFamily: FONT, fontWeight: 800, fontSize: 24, padding: "6px 16px", borderRadius: 10 }}>
                   Vague

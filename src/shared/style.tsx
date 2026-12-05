@@ -164,6 +164,8 @@ const CHUNKS: Chunk[] = (() => {
   return chunks;
 })();
 
+export const CAPTION_TOP = 1230;
+
 export function Captions({ hideFrom }: { hideFrom: number }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -178,7 +180,7 @@ export function Captions({ hideFrom }: { hideFrom: number }) {
   return (
     <div
       style={{
-        position: "absolute", top: 1230, left: 50, right: 50, display: "flex", flexWrap: "wrap",
+        position: "absolute", top: CAPTION_TOP, left: 50, right: 50, display: "flex", flexWrap: "wrap",
         justifyContent: "center", alignItems: "center", gap: "6px 18px",
         transform: `translateY(${(1 - inS) * 30}px)`, opacity: inS,
       }}
