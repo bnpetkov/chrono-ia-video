@@ -14,7 +14,9 @@ import {
   useVideoConfig,
 } from "remotion";
 
-import captions from "./captions.json";
+// shortcut: Captions is wired to m1's own captions.json, not a prop; give it
+// a captions-array argument when module 2 actually needs this shared file.
+import captions from "../videos/apprendre-claude-m1/captions.json";
 
 export const FONT = "ChronoMontserrat";
 export const INK = "#111111";

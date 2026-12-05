@@ -2,12 +2,12 @@ import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurr
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 
-import { Background, FONT, Header, Captions, INK, PALETTE } from "./style";
+import { Background, FONT, Header, Captions, INK, PALETTE } from "../../shared/style";
 import beats from "./beats.json";
 
 // v2 shooting script: real screen recordings drive every beat except the two
 // text cards (2, 8). Each beat's length comes from its own edge-tts clip
-// (public/voice/beatN.mp3, -10% rate) — see build order in the brief. Until
+// (public/voice/m1/beatN.mp3, -10% rate) — see build order in the brief. Until
 // the 7 recordings arrive, recording-driven beats show a neutral
 // "waiting for footage" placeholder (NOT a mockup of the Claude UI), so the
 // timing/overlay skeleton below is final and only the recording content
