@@ -179,10 +179,10 @@ function CautionStamp() {
 // BEAT 2 — Promesse: short distilled card, key clauses in red.
 function PromiseCard() {
   const parts = [
-    { text: "Sautez" }, { text: "ces" }, { text: "réglages," }, { text: "sinon" },
-    { text: "outil" }, { text: "décevant.", hot: true },
-    { text: "3" }, { text: "min" }, { text: ":" }, { text: "compte" }, { text: "prêt" },
-    { text: "et" }, { text: "vraie", hot: true }, { text: "question.", hot: true },
+    { text: "Sans" }, { text: "ces" }, { text: "trois" }, { text: "réglages," },
+    { text: "l'outil" }, { text: "déçoit.", hot: true },
+    { text: "3", hot: true }, { text: "minutes", hot: true }, { text: ":" }, { text: "compte" }, { text: "prêt," },
+    { text: "première" }, { text: "vraie" }, { text: "question." },
   ];
   return <HighlightText parts={parts} fontSize={48} bottom={meta.height - CONTENT_BOTTOM} />;
 }
