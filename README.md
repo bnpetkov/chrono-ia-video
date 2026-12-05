@@ -52,3 +52,13 @@ Found an issue with Remotion? [File an issue here](https://github.com/remotion-d
 ## License
 
 Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+
+## Known debt
+
+Three `style.tsx` files exist — `src/shared/style.tsx` (Apprendre Claude,
+all 7 modules) plus one each inside `notebooklm-chrono-ia` and
+`claude-code-bases`. Those two are already shot and are not being
+refactored. Rule going forward: a new series takes the channel-level
+things from `src/shared/style.tsx` — palette, font, captions, habillage —
+and adds only what is its own, such as a header title or a badge.
+No fourth full copy.
