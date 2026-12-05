@@ -1,0 +1,50 @@
+[
+  {
+    "beat": 1,
+    "voice_ms": 4008.0,
+    "frames60": 241,
+    "start_frame60": 0
+  },
+  {
+    "beat": 2,
+    "voice_ms": 5592.0,
+    "frames60": 345,
+    "start_frame60": 233
+  },
+  {
+    "beat": 3,
+    "voice_ms": 6240.0,
+    "frames60": 383,
+    "start_frame60": 570
+  },
+  {
+    "beat": 4,
+    "voice_ms": 4224.0,
+    "frames60": 290,
+    "start_frame60": 945
+  },
+  {
+    "beat": 5,
+    "voice_ms": 6288.0,
+    "frames60": 386,
+    "start_frame60": 1227
+  },
+  {
+    "beat": 6,
+    "voice_ms": 7080.0,
+    "frames60": 434,
+    "start_frame60": 1605
+  },
+  {
+    "beat": 7,
+    "voice_ms": 7752.0,
+    "frames60": 482,
+    "start_frame60": 2031
+  },
+  {
+    "beat": 8,
+    "voice_ms": 3384.0,
+    "frames60": 209,
+    "start_frame60": 2505
+  }
+]

@@ -1,0 +1,730 @@
+[
+  {
+    "text": "Et",
+    "startMs": 100.0,
+    "endMs": 212.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 225.0,
+    "endMs": 387.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vos",
+    "startMs": 400.0,
+    "endMs": 537.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cours",
+    "startMs": 550.0,
+    "endMs": 800.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 812.5,
+    "endMs": 925.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " transformaient",
+    "startMs": 937.5,
+    "endMs": 1550.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 1562.5,
+    "endMs": 1662.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " podcast",
+    "startMs": 1675.0,
+    "endMs": 2262.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tout",
+    "startMs": 2525.0,
+    "endMs": 2650.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " seuls",
+    "startMs": 2662.5,
+    "endMs": 3137.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " NotebookLM",
+    "startMs": 3983.3,
+    "endMs": 4908.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " c'est",
+    "startMs": 5170.8,
+    "endMs": 5358.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " l'outil",
+    "startMs": 5370.8,
+    "endMs": 5658.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gratuit",
+    "startMs": 5670.8,
+    "endMs": 6083.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 6095.8,
+    "endMs": 6220.8,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Google",
+    "startMs": 6233.3,
+    "endMs": 6708.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " qui",
+    "startMs": 6720.8,
+    "endMs": 6870.8,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lit",
+    "startMs": 6883.3,
+    "endMs": 7020.8,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vos",
+    "startMs": 7033.3,
+    "endMs": 7170.8,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " documents",
+    "startMs": 7183.3,
+    "endMs": 7683.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " à",
+    "startMs": 7695.8,
+    "endMs": 7745.8,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " votre",
+    "startMs": 7758.3,
+    "endMs": 8033.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " place",
+    "startMs": 8045.8,
+    "endMs": 8583.3,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Vous",
+    "startMs": 9600.0,
+    "endMs": 9750.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ajoutez",
+    "startMs": 9762.5,
+    "endMs": 10225.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vos",
+    "startMs": 10237.5,
+    "endMs": 10400.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sources",
+    "startMs": 10412.5,
+    "endMs": 10875.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " PDF",
+    "startMs": 11112.5,
+    "endMs": 11687.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notes",
+    "startMs": 11962.5,
+    "endMs": 12225.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 12237.5,
+    "endMs": 12362.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cours",
+    "startMs": 12375.0,
+    "endMs": 12737.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " liens",
+    "startMs": 12950.0,
+    "endMs": 13200.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " même",
+    "startMs": 13562.5,
+    "endMs": 13750.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " des",
+    "startMs": 13762.5,
+    "endMs": 13875.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vidéos",
+    "startMs": 13887.5,
+    "endMs": 14287.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " YouTube",
+    "startMs": 14300.0,
+    "endMs": 14862.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " En",
+    "startMs": 15850.0,
+    "endMs": 15987.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quelques",
+    "startMs": 16000.0,
+    "endMs": 16362.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " secondes",
+    "startMs": 16375.0,
+    "endMs": 16825.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " il",
+    "startMs": 17125.0,
+    "endMs": 17212.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vous",
+    "startMs": 17225.0,
+    "endMs": 17337.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " résume",
+    "startMs": 17350.0,
+    "endMs": 17775.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tout",
+    "startMs": 17787.5,
+    "endMs": 17987.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " point",
+    "startMs": 18300.0,
+    "endMs": 18487.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " par",
+    "startMs": 18500.0,
+    "endMs": 18700.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " point",
+    "startMs": 18712.5,
+    "endMs": 19087.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Et",
+    "startMs": 20550.0,
+    "endMs": 20687.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " surprise",
+    "startMs": 20925.0,
+    "endMs": 21550.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " il",
+    "startMs": 21912.5,
+    "endMs": 21987.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " peut",
+    "startMs": 22000.0,
+    "endMs": 22125.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " transformer",
+    "startMs": 22137.5,
+    "endMs": 22700.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vos",
+    "startMs": 22712.5,
+    "endMs": 22850.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notes",
+    "startMs": 22862.5,
+    "endMs": 23137.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 23150.0,
+    "endMs": 23200.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 23212.5,
+    "endMs": 23312.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vrai",
+    "startMs": 23325.0,
+    "endMs": 23487.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " podcast",
+    "startMs": 23500.0,
+    "endMs": 24075.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " avec",
+    "startMs": 24375.0,
+    "endMs": 24600.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " deux",
+    "startMs": 24612.5,
+    "endMs": 24750.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " voix",
+    "startMs": 24762.5,
+    "endMs": 24987.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " qui",
+    "startMs": 25000.0,
+    "endMs": 25150.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 25162.5,
+    "endMs": 25212.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " discutent",
+    "startMs": 25225.0,
+    "endMs": 25862.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Vous",
+    "startMs": 26850.0,
+    "endMs": 26975.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " avez",
+    "startMs": 26987.5,
+    "endMs": 27237.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " une",
+    "startMs": 27250.0,
+    "endMs": 27387.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " question",
+    "startMs": 27400.0,
+    "endMs": 27887.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Il",
+    "startMs": 28750.0,
+    "endMs": 28912.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vous",
+    "startMs": 28925.0,
+    "endMs": 29050.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " répond",
+    "startMs": 29062.5,
+    "endMs": 29500.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " et",
+    "startMs": 29862.5,
+    "endMs": 29900.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vous",
+    "startMs": 29912.5,
+    "endMs": 30050.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " montre",
+    "startMs": 30062.5,
+    "endMs": 30362.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " exactement",
+    "startMs": 30375.0,
+    "endMs": 31000.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dans",
+    "startMs": 31012.5,
+    "endMs": 31150.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quelle",
+    "startMs": 31162.5,
+    "endMs": 31375.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " source",
+    "startMs": 31387.5,
+    "endMs": 31800.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 31812.5,
+    "endMs": 32000.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " trouve",
+    "startMs": 32012.5,
+    "endMs": 32250.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 32262.5,
+    "endMs": 32362.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " réponse",
+    "startMs": 32375.0,
+    "endMs": 32950.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Pour",
+    "startMs": 33950.0,
+    "endMs": 34150.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " commencer",
+    "startMs": 34162.5,
+    "endMs": 34562.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ce",
+    "startMs": 34575.0,
+    "endMs": 34712.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " soir",
+    "startMs": 34725.0,
+    "endMs": 35125.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ouvrez",
+    "startMs": 35325.0,
+    "endMs": 35537.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notebooklm.google.com",
+    "startMs": 35550.0,
+    "endMs": 37237.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " importez",
+    "startMs": 37600.0,
+    "endMs": 38025.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 38037.5,
+    "endMs": 38125.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " seul",
+    "startMs": 38137.5,
+    "endMs": 38337.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " document",
+    "startMs": 38350.0,
+    "endMs": 38812.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " et",
+    "startMs": 39187.5,
+    "endMs": 39237.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " laissez",
+    "startMs": 39250.0,
+    "endMs": 39562.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " l'outil",
+    "startMs": 39575.0,
+    "endMs": 39875.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " travailler",
+    "startMs": 39887.5,
+    "endMs": 40275.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pour",
+    "startMs": 40287.5,
+    "endMs": 40487.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " vous",
+    "startMs": 40500.0,
+    "endMs": 40725.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Abonnez-vous",
+    "startMs": 41850.0,
+    "endMs": 42450.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pour",
+    "startMs": 42462.5,
+    "endMs": 42650.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plus",
+    "startMs": 42662.5,
+    "endMs": 42837.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " d'outils",
+    "startMs": 42850.0,
+    "endMs": 43325.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " et",
+    "startMs": 43337.5,
+    "endMs": 43412.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " astuces",
+    "startMs": 43425.0,
+    "endMs": 43862.5,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " IA",
+    "startMs": 43875.0,
+    "endMs": 44237.5,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
