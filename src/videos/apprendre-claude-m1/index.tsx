@@ -1,4 +1,4 @@
-import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 
@@ -70,29 +70,48 @@ function Stage({ children, bottom = 720 }: { children: React.ReactNode; bottom?:
   );
 }
 
+// The capture area for a recording-driven beat: sizes/positions the 920x82%
+// box once, and optionally overlays the Claude icon above whatever fills it —
+// placeholder today, the real screen recording once it lands — so the logo
+// survives that swap instead of living inside the placeholder itself.
+function CaptureBox({ children, logo }: { children: React.ReactNode; logo?: boolean }) {
+  return (
+    <Stage>
+      <div style={{ position: "relative", width: 920, height: "82%", borderRadius: 28, overflow: "hidden" }}>
+        {children}
+        {logo && (
+          <Img
+            src={staticFile("brand/claude-icon.svg")}
+            style={{ position: "absolute", bottom: 28, right: 28, width: 64, height: 64, opacity: 0.9 }}
+          />
+        )}
+      </div>
+    </Stage>
+  );
+}
+
 // Placeholder for a beat that needs a real screen recording. Not a mockup of
 // Claude's UI — just a neutral panel naming the still-missing shot, with a
-// slow pan/scale so nothing holds fully static per the animation spec.
+// slow pan/scale so nothing holds fully static per the animation spec. Fills
+// whatever CaptureBox it's placed in.
 function RecordingPlaceholder({ label, note }: { label: string; note: string }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame, fps, config: { damping: 16 } });
   const drift = interpolate(frame, [0, 600], [1, 1.04], { extrapolateRight: "clamp" });
   return (
-    <Stage>
-      <div
-        style={{
-          width: 920, height: "82%", borderRadius: 28, background: "#1b1b1b",
-          border: "3px dashed rgba(255,255,255,0.25)", display: "flex", flexDirection: "column",
-          alignItems: "center", justifyContent: "center", gap: 18, padding: 40, textAlign: "center",
-          opacity: s, transform: `scale(${interpolate(s, [0, 1], [0.92, 1]) * drift})`,
-        }}
-      >
-        <div style={{ fontSize: 44 }}>🎥</div>
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 32, color: "#FFFFFF" }}>{label}</div>
-        <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 22, color: "rgba(255,255,255,0.6)" }}>{note}</div>
-      </div>
-    </Stage>
+    <div
+      style={{
+        width: "100%", height: "100%", borderRadius: 28, background: "#1b1b1b",
+        border: "3px dashed rgba(255,255,255,0.25)", display: "flex", flexDirection: "column",
+        alignItems: "center", justifyContent: "center", gap: 18, padding: 40, textAlign: "center",
+        opacity: s, transform: `scale(${interpolate(s, [0, 1], [0.92, 1]) * drift})`,
+      }}
+    >
+      <div style={{ fontSize: 44 }}>🎥</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 32, color: "#FFFFFF" }}>{label}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 22, color: "rgba(255,255,255,0.6)" }}>{note}</div>
+    </div>
   );
 }
 
@@ -239,7 +258,9 @@ export default function ApprendreClaudeM1() {
         {/* 1. Accroche — recording 1, slow zoom toward center. */}
         <TransitionSeries.Sequence durationInFrames={beats[0].frames60}>
           <FastExit durationInFrames={beats[0].frames60}>
-            <RecordingPlaceholder label="Enregistrement 1" note="claude.ai, page d'accueil — zoom lent vers le centre" />
+            <CaptureBox>
+              <RecordingPlaceholder label="Enregistrement 1" note="claude.ai, page d'accueil — zoom lent vers le centre" />
+            </CaptureBox>
           </FastExit>
         </TransitionSeries.Sequence>
 
@@ -254,10 +275,12 @@ export default function ApprendreClaudeM1() {
 
         <TransitionSeries.Transition presentation={fade()} timing={TRANSITION} />
 
-        {/* 3. Ce que c'est — recording 1, slow pan + Claude logo (pending asset). */}
+        {/* 3. Ce que c'est — recording 1, slow pan + official Claude icon bottom right. */}
         <TransitionSeries.Sequence durationInFrames={beats[2].frames60}>
           <FastExit durationInFrames={beats[2].frames60}>
-            <RecordingPlaceholder label="Enregistrement 1" note="pan lent — logo Claude officiel en bas à droite (asset à venir)" />
+            <CaptureBox logo>
+              <RecordingPlaceholder label="Enregistrement 1" note="pan lent" />
+            </CaptureBox>
           </FastExit>
         </TransitionSeries.Sequence>
 
@@ -266,7 +289,9 @@ export default function ApprendreClaudeM1() {
         {/* 4. Étape 1 — créer le compte (recordings 2 puis 3). */}
         <TransitionSeries.Sequence durationInFrames={beats[3].frames60}>
           <FastExit durationInFrames={beats[3].frames60}>
-            <RecordingPlaceholder label="Enregistrements 2 → 3" note="création de compte x2, puis zoom 1.35 cadre rouge sur le nom du plan" />
+            <CaptureBox>
+              <RecordingPlaceholder label="Enregistrements 2 → 3" note="création de compte x2, puis zoom 1.35 cadre rouge sur le nom du plan" />
+            </CaptureBox>
           </FastExit>
         </TransitionSeries.Sequence>
 
@@ -275,7 +300,9 @@ export default function ApprendreClaudeM1() {
         {/* 5. Étape 2 — la langue (recording 4). */}
         <TransitionSeries.Sequence durationInFrames={beats[4].frames60}>
           <FastExit durationInFrames={beats[4].frames60}>
-            <RecordingPlaceholder label="Enregistrement 4" note="réglages → langue → français, suivre le curseur réel" />
+            <CaptureBox>
+              <RecordingPlaceholder label="Enregistrement 4" note="réglages → langue → français, suivre le curseur réel" />
+            </CaptureBox>
           </FastExit>
         </TransitionSeries.Sequence>
 
@@ -284,7 +311,9 @@ export default function ApprendreClaudeM1() {
         {/* 6. Étape 3 — instructions permanentes + 2 précautions (recording 5). */}
         <TransitionSeries.Sequence durationInFrames={beats[5].frames60}>
           <FastExit durationInFrames={beats[5].frames60}>
-            <RecordingPlaceholder label="Enregistrement 5" note="frappe x2 dans le champ d'instructions, puis tampon « jamais » sur un mot de passe barré" />
+            <CaptureBox>
+              <RecordingPlaceholder label="Enregistrement 5" note="frappe x2 dans le champ d'instructions, puis tampon « jamais » sur un mot de passe barré" />
+            </CaptureBox>
           </FastExit>
         </TransitionSeries.Sequence>
 
