@@ -56,6 +56,16 @@ export default function EndCard() {
         >
           🔔 S'ABONNER
         </div>
+        <div
+          style={{
+            fontFamily: FONT, fontWeight: 900, fontSize: 58, color: "#FFFFFF",
+            WebkitTextStroke: "8px #111111", paintOrder: "stroke fill",
+            textShadow: "0 8px 0 rgba(0,0,0,0.25)", textAlign: "center",
+            opacity: btnS, transform: `translateY(${(1 - btnS) * 20}px)`,
+          }}
+        >
+          Abonnez-vous pour la suite
+        </div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
