@@ -58,6 +58,24 @@ Found an issue with Remotion? [File an issue here](https://github.com/remotion-d
 
 Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
 
+## Upload to YouTube
+
+`tools/youtube_upload.py` uploads a rendered episode via the YouTube Data
+API v3. Dry run by default — pass `--confirm` to actually upload (manual
+approval gate; not wired into any automated render step).
+
+```console
+python3 tools/youtube_upload.py apprendre-claude-m3            # dry run
+python3 tools/youtube_upload.py apprendre-claude-m3 --confirm  # uploads, privacyStatus=private
+```
+
+Requires `pip install google-api-python-client google-auth-oauthlib`,
+an OAuth client at `~/.config/chrono-ia/client_secret.json`, and
+`src/videos/<episode>/publish.json` with at least `title` and
+`description` (optional `tags`, `categoryId`). First run opens a browser
+for consent and saves `~/.config/chrono-ia/token.json`; later runs refresh
+it automatically.
+
 ## Known debt
 
 Three `style.tsx` files exist — `src/shared/style.tsx` (Apprendre Claude,

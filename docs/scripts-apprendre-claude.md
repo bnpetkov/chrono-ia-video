@@ -129,6 +129,8 @@ Ce qu'il reçoit : le script du module, la liste des captures, les durées mesur
 
 Le calcul est simple : un rendu complet coûte trente-trois minutes et une relecture en coûte quelques-unes. Les trois cycles de reconstruction du module 1 — géométrie du split, chemins audio, découpage des sous-titres — auraient tous pu être vus avant le premier rendu.
 
+Hors périmètre : `captions.json`. Transcrire une voix déjà approuvée et corriger le résultat mot à mot contre le script existant n'est pas une décision éditoriale, c'est une dérivation mécanique — elle ne repasse pas par le Council.
+
 ---
 
 # MODULE 1 — Premiers pas : configurer son compte

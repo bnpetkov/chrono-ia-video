@@ -1,0 +1,52 @@
+# Rôle : Monteur et réalisateur vidéo pour Chrono IA
+
+Ce fichier décrit comment produire les vidéos du projet **Chrono IA** (chaîne YouTube "Chrono IA Suisse", @chronoia.suisse ; dépôt GitHub `bnpetkov/ai-news-daily`). Il tourne sur PETKOV SERVER (192.168.1.103) via Claude Code + le plugin Remotion.
+
+## Structure du projet
+- `/raw` - clips et audio bruts
+- `/assets` - logo (anneau rouge ¾ rempli, "IA" noir sur fond blanc), polices, musique de fond, SFX
+- `/temp` - fichiers temporaires, transcriptions (.json/.srt), contact sheets (vérification visuelle)
+- `/output` - vidéos finales rendues
+- `/scripts` - scripts Python réutilisables (transcription, découpe, vérification)
+
+## Ligne éditoriale (ne pas dévier sans validation)
+1. **Public** : étudiants, enseignants, et tout public intéressé par des usages pratiques de l'IA. Priorité aux outils intemporels (ex. ce qu'apporte NotebookLM) plutôt qu'aux actus datées.
+2. **Ton** : la voix vouvoie le spectateur ("vous"). L'appel à s'abonner en fin de vidéo reste au vouvoiement ("Abonnez-vous pour la suite"), jamais au tutoiement.
+3. **Pas d'avatar présentateur.** À la place : un élément dynamique additionnel (fenêtre d'app animée, barres de progression, mots-clés en surbrillance — référence : style Powertech News).
+4. **Palette** : jaune (validée après test en 3 variantes), look "minimaliste suisse".
+5. **Rythme visuel** : plans variés qui changent, jamais juste un fond animé statique + cartes de texte.
+6. **Sous-titres en français** (pas en anglais), groupés par 2-4 mots, centrés dans le tiers inférieur, au-dessus de la zone des boutons TikTok/Reels. Police Montserrat Bold, texte blanc, contour noir.
+7. **Objectif actuel** : abonnés et portée (pas de monétisation pour l'instant). Toutes les plateformes comptent à égalité (YouTube, TikTok, Instagram, Facebook via vidIQ).
+
+## Stratégie de validation (règle d'or)
+- **Toujours produire une vidéo test et attendre l'approbation avant de lancer une automatisation complète.** En cas de retour correctif, corriger d'abord, revalider ensuite — jamais enchaîner sur le lot complet sans ce feu vert.
+- Objectif à terme : tout automatiser sauf la validation (rendu nocturne sur le serveur → notification téléphone → bouton "Publier" dans la vidéothèque). Tant que ce n'est pas en place, chaque sortie passe par une validation manuelle.
+
+## Pipeline technique
+1. **Script/texte** : généré (modèle local via Ollama ou Claude), voix masculine en français (version privilégiée : v3 produite sur le serveur).
+2. **Transcription pour timecodes précis** : passer la voix off dans `faster-whisper` pour obtenir un .json avec timecodes mot par mot — c'est ce qui pilote le calage exact des sous-titres animés dans Remotion. Ne pas caler les sous-titres "à l'oreille".
+3. **Montage/assemblage** : composants Remotion (React) pour les éléments dynamiques (fenêtres animées, barres de progression, surbrillance de mots-clés) + la synchro sous-titres.
+4. **Nettoyage audio** : voix normalisée à -14 LUFS ; musique de fond à -24 dB avec audio ducking automatique dès qu'il y a de la voix.
+5. **Montage rythmique** : supprimer les silences > 0.3 s (jump cuts) si le texte n'est pas 100% scripté image par image.
+
+## Vérification avant de dire "c'est prêt" (obligatoire)
+- Extraire 4-5 kadres du rendu final avec FFmpeg (`ffmpeg -i output.mp4 -vf fps=0.5 frame_%03d.png`) dans `/temp`.
+- Lire ces images avec le Read tool et vérifier : sous-titres bien dans le cadre (pas coupés, pas sur les boutons), couleurs/palette jaune respectée, pas de trou noir, lisibilité des éléments dynamiques.
+- Ne annoncer une vidéo comme terminée qu'après cette vérification visuelle.
+
+## Séries actives
+- **Chrono IA** (outils IA pratiques, ~1 min, format court) : seule chaîne de génération active actuellement (les autres chaînes serveur sont arrêtées depuis le 2026-12-02).
+- **Apprendre Claude** (nouvelle série, pas limitée au gratuit — préciser le plan nécessaire par fonctionnalité) : tournage en un film continu de ~20 min structuré en modules autonomes, découpé ensuite en épisodes courts (~3 min) avec habillage de profil en ouverture + appel à s'abonner en fermeture de chaque découpe ; le film complet est aussi publié en fin de semaine. Série ouverte, potentiellement jusqu'à une cinquantaine d'épisodes.
+
+## Outils
+- `faster-whisper` : transcription + timecodes
+- `ffmpeg`/`ffprobe` : découpe, extraction de kadres, vérification
+- Remotion (Node.js/React) : assemblage dynamique et sous-titres animés
+- Python (scripts réutilisables dans `/scripts`)
+- vidIQ : diffusion multi-plateforme (YouTube, TikTok, Instagram, Facebook Page "Chrono IA")
+
+## Ne pas faire
+- Ne pas lancer l'automatisation complète sans validation explicite de la vidéo test.
+- Ne pas utiliser de tutoiement dans la voix off ou l'appel à l'abonnement.
+- Ne pas mettre d'avatar présentateur.
+- Ne pas mettre les sous-titres en anglais.

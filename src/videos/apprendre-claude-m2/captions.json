@@ -1,0 +1,2690 @@
+[
+  {
+    "text": "Quinze",
+    "startMs": 0.0,
+    "endMs": 440.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pages",
+    "startMs": 440.0,
+    "endMs": 700.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "à",
+    "startMs": 700.0,
+    "endMs": 900.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "lire",
+    "startMs": 900.0,
+    "endMs": 1140.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 2100.0,
+    "endMs": 2380.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "avez",
+    "startMs": 2380.0,
+    "endMs": 2620.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dix",
+    "startMs": 2620.0,
+    "endMs": 2860.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "minutes",
+    "startMs": 2860.0,
+    "endMs": 3120.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Claude",
+    "startMs": 4344.0,
+    "endMs": 4884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "peut",
+    "startMs": 4884.0,
+    "endMs": 5064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 5064.0,
+    "endMs": 5204.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résumer",
+    "startMs": 5204.0,
+    "endMs": 5604.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mais",
+    "startMs": 6724.0,
+    "endMs": 6984.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "si",
+    "startMs": 6984.0,
+    "endMs": 7184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 7184.0,
+    "endMs": 7324.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "demandez",
+    "startMs": 7324.0,
+    "endMs": 7784.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "juste",
+    "startMs": 7784.0,
+    "endMs": 8004.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résume",
+    "startMs": 8004.0,
+    "endMs": 8604.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 8884.0,
+    "endMs": 9004.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "allez",
+    "startMs": 9004.0,
+    "endMs": 9164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "obtenir",
+    "startMs": 9164.0,
+    "endMs": 9704.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 9704.0,
+    "endMs": 9864.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "texte",
+    "startMs": 9864.0,
+    "endMs": 10244.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fade",
+    "startMs": 10244.0,
+    "endMs": 10524.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "que",
+    "startMs": 10904.0,
+    "endMs": 11044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 11044.0,
+    "endMs": 11164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "devrez",
+    "startMs": 11164.0,
+    "endMs": 11464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "relire",
+    "startMs": 11464.0,
+    "endMs": 11804.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 11804.0,
+    "endMs": 11944.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "entier",
+    "startMs": 11944.0,
+    "endMs": 12324.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Voilà",
+    "startMs": 13344.0,
+    "endMs": 13704.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "comment",
+    "startMs": 13704.0,
+    "endMs": 14024.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "demander",
+    "startMs": 14024.0,
+    "endMs": 14524.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "correctement",
+    "startMs": 14524.0,
+    "endMs": 15184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 16224.0,
+    "endMs": 16584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pouvez",
+    "startMs": 16584.0,
+    "endMs": 16884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "coller",
+    "startMs": 16884.0,
+    "endMs": 17224.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 17224.0,
+    "endMs": 17344.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "texte",
+    "startMs": 17344.0,
+    "endMs": 17764.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "directement",
+    "startMs": 17764.0,
+    "endMs": 18304.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dans",
+    "startMs": 18304.0,
+    "endMs": 18504.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la",
+    "startMs": 18504.0,
+    "endMs": 18644.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "conversation",
+    "startMs": 18644.0,
+    "endMs": 19284.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ou",
+    "startMs": 19284.0,
+    "endMs": 19844.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "déposer",
+    "startMs": 19844.0,
+    "endMs": 20224.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 20224.0,
+    "endMs": 20404.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fichier",
+    "startMs": 20404.0,
+    "endMs": 20844.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 21144.0,
+    "endMs": 21324.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "PDF",
+    "startMs": 21324.0,
+    "endMs": 21584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 22184.0,
+    "endMs": 22284.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "document",
+    "startMs": 22284.0,
+    "endMs": 22624.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Word",
+    "startMs": 22624.0,
+    "endMs": 23064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 23424.0,
+    "endMs": 23604.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "article",
+    "startMs": 23604.0,
+    "endMs": 24044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Claude",
+    "startMs": 25064.0,
+    "endMs": 25564.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 25564.0,
+    "endMs": 25684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "lit",
+    "startMs": 25684.0,
+    "endMs": 25844.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 25844.0,
+    "endMs": 25984.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "entier",
+    "startMs": 25984.0,
+    "endMs": 26404.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 26404.0,
+    "endMs": 26884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "travaille",
+    "startMs": 26884.0,
+    "endMs": 27164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dessus",
+    "startMs": 27164.0,
+    "endMs": 27624.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Résumé",
+    "startMs": 28624.0,
+    "endMs": 29364.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "reformulation",
+    "startMs": 29804.0,
+    "endMs": 30464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "comparaison",
+    "startMs": 31064.0,
+    "endMs": 31624.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "extraction",
+    "startMs": 32084.0,
+    "endMs": 32444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "des",
+    "startMs": 32444.0,
+    "endMs": 32724.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "points",
+    "startMs": 32724.0,
+    "endMs": 32944.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "clés",
+    "startMs": 32944.0,
+    "endMs": 33284.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "On",
+    "startMs": 34296.0,
+    "endMs": 34656.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dépose",
+    "startMs": 34656.0,
+    "endMs": 35056.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 35056.0,
+    "endMs": 35196.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fichier",
+    "startMs": 35196.0,
+    "endMs": 35616.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "avec",
+    "startMs": 35616.0,
+    "endMs": 35796.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 35796.0,
+    "endMs": 36036.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "bouton",
+    "startMs": 36036.0,
+    "endMs": 36336.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "plus",
+    "startMs": 36336.0,
+    "endMs": 36736.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 37056.0,
+    "endMs": 37196.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "bas",
+    "startMs": 37196.0,
+    "endMs": 37336.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 37336.0,
+    "endMs": 37456.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la",
+    "startMs": 37456.0,
+    "endMs": 37556.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "zone",
+    "startMs": 37556.0,
+    "endMs": 37796.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 37796.0,
+    "endMs": 37976.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "saisie",
+    "startMs": 37976.0,
+    "endMs": 38396.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "L'aperçu",
+    "startMs": 39236.0,
+    "endMs": 39996.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "s'affiche",
+    "startMs": 39996.0,
+    "endMs": 40456.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 40836.0,
+    "endMs": 40996.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "document",
+    "startMs": 40996.0,
+    "endMs": 41356.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "est",
+    "startMs": 41356.0,
+    "endMs": 41576.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "bien",
+    "startMs": 41576.0,
+    "endMs": 41776.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pris",
+    "startMs": 41776.0,
+    "endMs": 41996.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 41996.0,
+    "endMs": 42136.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "compte",
+    "startMs": 42136.0,
+    "endMs": 42476.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Première",
+    "startMs": 43584.0,
+    "endMs": 44124.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tentative",
+    "startMs": 44124.0,
+    "endMs": 44824.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "celle",
+    "startMs": 45124.0,
+    "endMs": 45364.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "que",
+    "startMs": 45364.0,
+    "endMs": 45564.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tout",
+    "startMs": 45564.0,
+    "endMs": 45744.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 45744.0,
+    "endMs": 45844.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "monde",
+    "startMs": 45844.0,
+    "endMs": 46024.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fait",
+    "startMs": 46024.0,
+    "endMs": 46324.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résume",
+    "startMs": 46684.0,
+    "endMs": 47104.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 47104.0,
+    "endMs": 47264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "document",
+    "startMs": 47264.0,
+    "endMs": 47644.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Regardez",
+    "startMs": 49004.0,
+    "endMs": 49404.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 49404.0,
+    "endMs": 49524.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résultat",
+    "startMs": 49524.0,
+    "endMs": 50104.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Ce",
+    "startMs": 51124.0,
+    "endMs": 51344.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "n'est",
+    "startMs": 51344.0,
+    "endMs": 51484.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 51484.0,
+    "endMs": 51624.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "faux",
+    "startMs": 51624.0,
+    "endMs": 51844.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mais",
+    "startMs": 52904.0,
+    "endMs": 53164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "c'est",
+    "startMs": 53164.0,
+    "endMs": 53364.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "plat",
+    "startMs": 53364.0,
+    "endMs": 53584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "c'est",
+    "startMs": 53964.0,
+    "endMs": 54104.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "long",
+    "startMs": 54104.0,
+    "endMs": 54284.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 54704.0,
+    "endMs": 54764.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ça",
+    "startMs": 54764.0,
+    "endMs": 54924.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ne",
+    "startMs": 54924.0,
+    "endMs": 55044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 55044.0,
+    "endMs": 55144.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dit",
+    "startMs": 55144.0,
+    "endMs": 55284.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 55284.0,
+    "endMs": 55464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "quoi",
+    "startMs": 55464.0,
+    "endMs": 55644.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 55644.0,
+    "endMs": 55864.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "faire",
+    "startMs": 55864.0,
+    "endMs": 56044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Deuxième",
+    "startMs": 57264.0,
+    "endMs": 57924.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tentative",
+    "startMs": 57924.0,
+    "endMs": 58604.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "On",
+    "startMs": 59664.0,
+    "endMs": 59884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ajoute",
+    "startMs": 59884.0,
+    "endMs": 60204.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "trois",
+    "startMs": 60204.0,
+    "endMs": 60464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "choses",
+    "startMs": 60464.0,
+    "endMs": 60824.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la",
+    "startMs": 61284.0,
+    "endMs": 61404.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "longueur",
+    "startMs": 61404.0,
+    "endMs": 61924.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 62244.0,
+    "endMs": 62404.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "public",
+    "startMs": 62404.0,
+    "endMs": 62664.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "visé",
+    "startMs": 62664.0,
+    "endMs": 63224.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 63224.0,
+    "endMs": 63604.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 63604.0,
+    "endMs": 63784.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "qu'il",
+    "startMs": 63784.0,
+    "endMs": 63964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "faut",
+    "startMs": 63964.0,
+    "endMs": 64144.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "absolument",
+    "startMs": 64144.0,
+    "endMs": 64584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "garder",
+    "startMs": 64584.0,
+    "endMs": 65064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Résume",
+    "startMs": 66184.0,
+    "endMs": 66644.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 66644.0,
+    "endMs": 66824.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "document",
+    "startMs": 66824.0,
+    "endMs": 67164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 67164.0,
+    "endMs": 67384.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "cinq",
+    "startMs": 67384.0,
+    "endMs": 67624.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "points",
+    "startMs": 67624.0,
+    "endMs": 67964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pour",
+    "startMs": 67964.0,
+    "endMs": 68544.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "quelqu'un",
+    "startMs": 68544.0,
+    "endMs": 69044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "qui",
+    "startMs": 69044.0,
+    "endMs": 69164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "doit",
+    "startMs": 69164.0,
+    "endMs": 69304.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 69304.0,
+    "endMs": 69444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "présenter",
+    "startMs": 69444.0,
+    "endMs": 69884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "à",
+    "startMs": 69884.0,
+    "endMs": 70084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "l'oral",
+    "startMs": 70084.0,
+    "endMs": 70264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "demain",
+    "startMs": 70264.0,
+    "endMs": 70684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 70684.0,
+    "endMs": 70944.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "qui",
+    "startMs": 70944.0,
+    "endMs": 71064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "n'y",
+    "startMs": 71064.0,
+    "endMs": 71244.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "connaît",
+    "startMs": 71244.0,
+    "endMs": 71544.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "rien",
+    "startMs": 71544.0,
+    "endMs": 71804.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 71804.0,
+    "endMs": 72264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "garde",
+    "startMs": 72264.0,
+    "endMs": 72504.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 72504.0,
+    "endMs": 72704.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "chiffres",
+    "startMs": 72704.0,
+    "endMs": 73024.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "exacts",
+    "startMs": 73024.0,
+    "endMs": 74064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Et",
+    "startMs": 74724.0,
+    "endMs": 74944.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "là",
+    "startMs": 74944.0,
+    "endMs": 75084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la",
+    "startMs": 75504.0,
+    "endMs": 75624.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "réponse",
+    "startMs": 75624.0,
+    "endMs": 75944.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "est",
+    "startMs": 75944.0,
+    "endMs": 76244.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "directement",
+    "startMs": 76244.0,
+    "endMs": 76724.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "utilisable",
+    "startMs": 76724.0,
+    "endMs": 77544.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Et",
+    "startMs": 78624.0,
+    "endMs": 78964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 78964.0,
+    "endMs": 79084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "n'êtes",
+    "startMs": 79084.0,
+    "endMs": 79264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 79264.0,
+    "endMs": 79464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "obligé",
+    "startMs": 79464.0,
+    "endMs": 79964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 79964.0,
+    "endMs": 80084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "repartir",
+    "startMs": 80084.0,
+    "endMs": 80584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 80584.0,
+    "endMs": 80684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "zéro",
+    "startMs": 80684.0,
+    "endMs": 81044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 81864.0,
+    "endMs": 82284.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pouvez",
+    "startMs": 82284.0,
+    "endMs": 82584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "corriger",
+    "startMs": 82584.0,
+    "endMs": 83004.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 83004.0,
+    "endMs": 83204.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "seul",
+    "startMs": 83204.0,
+    "endMs": 83384.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "point",
+    "startMs": 83384.0,
+    "endMs": 83684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 84144.0,
+    "endMs": 84264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "point",
+    "startMs": 84264.0,
+    "endMs": 84464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "trois",
+    "startMs": 84464.0,
+    "endMs": 84744.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "est",
+    "startMs": 84744.0,
+    "endMs": 84924.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "trop",
+    "startMs": 84924.0,
+    "endMs": 85064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "technique",
+    "startMs": 85064.0,
+    "endMs": 85444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "réécris-le",
+    "startMs": 85944.0,
+    "endMs": 86424.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "simplement",
+    "startMs": 86424.0,
+    "endMs": 86984.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Claude",
+    "startMs": 88084.0,
+    "endMs": 88444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "garde",
+    "startMs": 88444.0,
+    "endMs": 88744.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tout",
+    "startMs": 88744.0,
+    "endMs": 88984.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 88984.0,
+    "endMs": 89124.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "reste",
+    "startMs": 89124.0,
+    "endMs": 89444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "C'est",
+    "startMs": 90484.0,
+    "endMs": 90884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "une",
+    "startMs": 90884.0,
+    "endMs": 91004.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "conversation",
+    "startMs": 91004.0,
+    "endMs": 91564.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 92204.0,
+    "endMs": 92324.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 92324.0,
+    "endMs": 92464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "distributeur",
+    "startMs": 92464.0,
+    "endMs": 93264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Et",
+    "startMs": 94344.0,
+    "endMs": 94684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "parfois",
+    "startMs": 94684.0,
+    "endMs": 95044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 95524.0,
+    "endMs": 95684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "que",
+    "startMs": 95684.0,
+    "endMs": 95824.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 95824.0,
+    "endMs": 95964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "voulez",
+    "startMs": 95964.0,
+    "endMs": 96184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "n'est",
+    "startMs": 96184.0,
+    "endMs": 96344.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 96344.0,
+    "endMs": 96504.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 96504.0,
+    "endMs": 96684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résumé",
+    "startMs": 96684.0,
+    "endMs": 97064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "du",
+    "startMs": 97064.0,
+    "endMs": 97224.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tout",
+    "startMs": 97224.0,
+    "endMs": 97444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 98484.0,
+    "endMs": 98684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "voulez",
+    "startMs": 98684.0,
+    "endMs": 98924.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "trois",
+    "startMs": 98924.0,
+    "endMs": 99164.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "informations",
+    "startMs": 99164.0,
+    "endMs": 99584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "précises",
+    "startMs": 99584.0,
+    "endMs": 100464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "noyées",
+    "startMs": 100764.0,
+    "endMs": 101084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dans",
+    "startMs": 101084.0,
+    "endMs": 101244.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "quarante",
+    "startMs": 101244.0,
+    "endMs": 101584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pages",
+    "startMs": 101584.0,
+    "endMs": 101984.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Demandez-les",
+    "startMs": 103144.0,
+    "endMs": 103744.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "directement",
+    "startMs": 103744.0,
+    "endMs": 104384.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "donne-moi",
+    "startMs": 104884.0,
+    "endMs": 105224.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "uniquement",
+    "startMs": 105224.0,
+    "endMs": 105704.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 105704.0,
+    "endMs": 105824.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dates",
+    "startMs": 105824.0,
+    "endMs": 106184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 106624.0,
+    "endMs": 106704.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "montants",
+    "startMs": 106704.0,
+    "endMs": 107044.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 107044.0,
+    "endMs": 107184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 107184.0,
+    "endMs": 107304.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "nom",
+    "startMs": 107304.0,
+    "endMs": 107424.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "des",
+    "startMs": 107424.0,
+    "endMs": 107564.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "parties",
+    "startMs": 107564.0,
+    "endMs": 107964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "sous",
+    "startMs": 108344.0,
+    "endMs": 108584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "forme",
+    "startMs": 108584.0,
+    "endMs": 108784.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 108784.0,
+    "endMs": 108964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tableau",
+    "startMs": 108964.0,
+    "endMs": 109384.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 110344.0,
+    "endMs": 110684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "obtenez",
+    "startMs": 110684.0,
+    "endMs": 111144.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 111144.0,
+    "endMs": 111264.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tableau",
+    "startMs": 111264.0,
+    "endMs": 111744.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 112044.0,
+    "endMs": 112184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 112184.0,
+    "endMs": 112364.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "texte",
+    "startMs": 112364.0,
+    "endMs": 112684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "à",
+    "startMs": 112684.0,
+    "endMs": 112784.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "relire",
+    "startMs": 112784.0,
+    "endMs": 113124.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "C'est",
+    "startMs": 114204.0,
+    "endMs": 114564.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "souvent",
+    "startMs": 114564.0,
+    "endMs": 114864.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "plus",
+    "startMs": 114864.0,
+    "endMs": 115084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "utile",
+    "startMs": 115084.0,
+    "endMs": 115444.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "qu'un",
+    "startMs": 115444.0,
+    "endMs": 115644.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résumé",
+    "startMs": 115644.0,
+    "endMs": 116064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 116464.0,
+    "endMs": 116604.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "beaucoup",
+    "startMs": 116604.0,
+    "endMs": 116864.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "plus",
+    "startMs": 116864.0,
+    "endMs": 117124.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "rapide",
+    "startMs": 117124.0,
+    "endMs": 117504.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "à",
+    "startMs": 117504.0,
+    "endMs": 117644.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vérifier",
+    "startMs": 117644.0,
+    "endMs": 118064.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Même",
+    "startMs": 119024.0,
+    "endMs": 119504.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "logique",
+    "startMs": 119504.0,
+    "endMs": 119964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pour",
+    "startMs": 119964.0,
+    "endMs": 120184.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "comparer",
+    "startMs": 120184.0,
+    "endMs": 120764.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "collez",
+    "startMs": 121124.0,
+    "endMs": 121364.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "deux",
+    "startMs": 121364.0,
+    "endMs": 121584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "versions",
+    "startMs": 121584.0,
+    "endMs": 121884.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "d'un",
+    "startMs": 121884.0,
+    "endMs": 122124.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "document",
+    "startMs": 122124.0,
+    "endMs": 122464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 122464.0,
+    "endMs": 122684.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "demandez",
+    "startMs": 122684.0,
+    "endMs": 123124.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 123124.0,
+    "endMs": 123304.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "qui",
+    "startMs": 123304.0,
+    "endMs": 123464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "a",
+    "startMs": 123464.0,
+    "endMs": 123584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "changé",
+    "startMs": 123584.0,
+    "endMs": 124004.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "entre",
+    "startMs": 124004.0,
+    "endMs": 124204.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 124204.0,
+    "endMs": 124384.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "deux",
+    "startMs": 124384.0,
+    "endMs": 124584.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Claude",
+    "startMs": 125564.0,
+    "endMs": 125984.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ne",
+    "startMs": 125984.0,
+    "endMs": 126084.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "se",
+    "startMs": 126084.0,
+    "endMs": 126244.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fatigue",
+    "startMs": 126244.0,
+    "endMs": 126504.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pas",
+    "startMs": 126504.0,
+    "endMs": 126824.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "sur",
+    "startMs": 126824.0,
+    "endMs": 127024.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 127024.0,
+    "endMs": 127204.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "genre",
+    "startMs": 127204.0,
+    "endMs": 127404.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 127404.0,
+    "endMs": 127564.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "travail",
+    "startMs": 127564.0,
+    "endMs": 127904.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 129124.0,
+    "endMs": 129464.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "si",
+    "startMs": 129744.0,
+    "endMs": 129964.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Un",
+    "startMs": 131016.0,
+    "endMs": 131396.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "avertissement",
+    "startMs": 131396.0,
+    "endMs": 132056.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 132496.0,
+    "endMs": 132616.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "il",
+    "startMs": 132616.0,
+    "endMs": 132716.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "est",
+    "startMs": 132716.0,
+    "endMs": 132836.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "important",
+    "startMs": 132836.0,
+    "endMs": 133316.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Un",
+    "startMs": 134376.0,
+    "endMs": 134616.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "résumé",
+    "startMs": 134616.0,
+    "endMs": 135056.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "supprime",
+    "startMs": 135056.0,
+    "endMs": 135476.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 135476.0,
+    "endMs": 135616.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "l'information",
+    "startMs": 135616.0,
+    "endMs": 136196.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "c'est",
+    "startMs": 136656.0,
+    "endMs": 136836.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "son",
+    "startMs": 136836.0,
+    "endMs": 136996.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "travail",
+    "startMs": 136996.0,
+    "endMs": 137396.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Si",
+    "startMs": 138616.0,
+    "endMs": 138856.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 138856.0,
+    "endMs": 139016.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "document",
+    "startMs": 139016.0,
+    "endMs": 139376.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "compte",
+    "startMs": 139376.0,
+    "endMs": 139776.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pour",
+    "startMs": 139776.0,
+    "endMs": 140016.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 140016.0,
+    "endMs": 140136.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "examen",
+    "startMs": 140136.0,
+    "endMs": 140616.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 140936.0,
+    "endMs": 141116.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "contrat",
+    "startMs": 141116.0,
+    "endMs": 141456.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ou",
+    "startMs": 141456.0,
+    "endMs": 141656.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "une",
+    "startMs": 141656.0,
+    "endMs": 141756.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "décision",
+    "startMs": 141756.0,
+    "endMs": 142336.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "relisez",
+    "startMs": 142736.0,
+    "endMs": 143176.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 143176.0,
+    "endMs": 143276.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "passages",
+    "startMs": 143276.0,
+    "endMs": 143576.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "d'origine",
+    "startMs": 143576.0,
+    "endMs": 144136.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "sur",
+    "startMs": 144136.0,
+    "endMs": 144436.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "les",
+    "startMs": 144436.0,
+    "endMs": 144556.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "points",
+    "startMs": 144556.0,
+    "endMs": 144796.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "qui",
+    "startMs": 144796.0,
+    "endMs": 144996.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vous",
+    "startMs": 144996.0,
+    "endMs": 145136.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "engagent",
+    "startMs": 145136.0,
+    "endMs": 145476.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Demandez",
+    "startMs": 146696.0,
+    "endMs": 147216.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "d'ailleurs",
+    "startMs": 147216.0,
+    "endMs": 147556.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la",
+    "startMs": 147556.0,
+    "endMs": 147736.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pagination",
+    "startMs": 147736.0,
+    "endMs": 148336.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "indique",
+    "startMs": 148816.0,
+    "endMs": 149216.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 149216.0,
+    "endMs": 149356.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "numéro",
+    "startMs": 149356.0,
+    "endMs": 149616.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 149616.0,
+    "endMs": 149836.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "page",
+    "startMs": 149836.0,
+    "endMs": 150156.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "pour",
+    "startMs": 150156.0,
+    "endMs": 150356.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "chaque",
+    "startMs": 150356.0,
+    "endMs": 150596.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "point",
+    "startMs": 150596.0,
+    "endMs": 150916.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Vous",
+    "startMs": 152056.0,
+    "endMs": 152216.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "retrouvez",
+    "startMs": 152216.0,
+    "endMs": 152696.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "la",
+    "startMs": 152696.0,
+    "endMs": 152796.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "source",
+    "startMs": 152796.0,
+    "endMs": 153056.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "en",
+    "startMs": 153056.0,
+    "endMs": 153296.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dix",
+    "startMs": 153296.0,
+    "endMs": 153476.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "secondes",
+    "startMs": 153476.0,
+    "endMs": 153956.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Le",
+    "startMs": 154968.0,
+    "endMs": 155328.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dépôt",
+    "startMs": 155328.0,
+    "endMs": 155688.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 155688.0,
+    "endMs": 155788.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fichiers",
+    "startMs": 155788.0,
+    "endMs": 156168.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fonctionne",
+    "startMs": 156168.0,
+    "endMs": 156448.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "sur",
+    "startMs": 156448.0,
+    "endMs": 156868.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "le",
+    "startMs": 156868.0,
+    "endMs": 157008.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "plan",
+    "startMs": 157008.0,
+    "endMs": 157228.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "gratuit",
+    "startMs": 157228.0,
+    "endMs": 157668.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "avec",
+    "startMs": 158068.0,
+    "endMs": 158308.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "une",
+    "startMs": 158308.0,
+    "endMs": 158568.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "limite",
+    "startMs": 158568.0,
+    "endMs": 158828.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 158828.0,
+    "endMs": 159048.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "taille",
+    "startMs": 159048.0,
+    "endMs": 159368.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "et",
+    "startMs": 159368.0,
+    "endMs": 159468.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "un",
+    "startMs": 159468.0,
+    "endMs": 159608.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "nombre",
+    "startMs": 159608.0,
+    "endMs": 159828.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "de",
+    "startMs": 159828.0,
+    "endMs": 160008.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "messages",
+    "startMs": 160008.0,
+    "endMs": 160288.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "par",
+    "startMs": 160288.0,
+    "endMs": 160588.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "jour",
+    "startMs": 160588.0,
+    "endMs": 160868.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Prochain",
+    "startMs": 161968.0,
+    "endMs": 162508.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "point",
+    "startMs": 162508.0,
+    "endMs": 162768.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "comment",
+    "startMs": 163248.0,
+    "endMs": 163588.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "savoir",
+    "startMs": 163588.0,
+    "endMs": 163928.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "si",
+    "startMs": 163928.0,
+    "endMs": 164148.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ce",
+    "startMs": 164148.0,
+    "endMs": 164308.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "que",
+    "startMs": 164308.0,
+    "endMs": 164468.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Claude",
+    "startMs": 164468.0,
+    "endMs": 164808.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "affirme",
+    "startMs": 164808.0,
+    "endMs": 165028.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "est",
+    "startMs": 165028.0,
+    "endMs": 165248.0,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "vrai",
+    "startMs": 165248.0,
+    "endMs": 165448.0,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "text": "Trois", "startMs": 0, "endMs": 350, "timestampMs": null, "confidence": null },
+  { "text": "réglages", "startMs": 380, "endMs": 820, "timestampMs": null, "confidence": null },
+  { "text": "Claude", "startMs": 850, "endMs": 1200, "timestampMs": null, "confidence": null },
+  { "text": "à", "startMs": 1230, "endMs": 1300, "timestampMs": null, "confidence": null },
+  { "text": "connaître.", "startMs": 1330, "endMs": 1850, "timestampMs": null, "confidence": null }
+]

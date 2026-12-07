@@ -1,6 +1,7 @@
 import { AbsoluteFill, Audio, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
-import { Background, FONT, INK, PALETTE } from "../../shared/style";
+import { Background as ClassicBackground, FONT, INK, PALETTE as CLASSIC_PALETTE } from "../../shared/style";
+import { Background as DarkTechBackground, PALETTE as DARK_TECH_PALETTE } from "../../shared/chrono-style";
 
 // Shared end card: 5s of channel habillage + a subscribe prompt, appended
 // only to the -short composition of each module (see apprendre-claude-m1-short).
@@ -13,15 +14,23 @@ export const meta = {
   height: 1920,
 };
 
-const ACCENT = PALETTE.barFill;
+type Variant = "classic" | "dark-tech";
 
-export default function EndCard() {
+// classic = the original yellow/red habillage, unchanged. dark-tech = the
+// chrono-ia-3min palette, for episodes shot in that visual style.
+const THEMES: Record<Variant, { Background: React.FC; accent: string; text: string }> = {
+  classic: { Background: ClassicBackground, accent: CLASSIC_PALETTE.barFill, text: INK },
+  "dark-tech": { Background: DarkTechBackground, accent: DARK_TECH_PALETTE.accent, text: DARK_TECH_PALETTE.text },
+};
+
+export default function EndCard({ variant = "classic" }: { variant?: Variant }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const logoS = spring({ frame, fps, config: { damping: 14 } });
   const titleS = spring({ frame: frame - 6, fps, config: { damping: 12 } });
   const btnS = spring({ frame: frame - 24, fps, config: { damping: 11, stiffness: 200 } });
   const pulse = 1 + Math.sin(frame / 10) * 0.04;
+  const { Background, accent, text } = THEMES[variant];
 
   return (
     <AbsoluteFill>
@@ -40,7 +49,7 @@ export default function EndCard() {
         </div>
         <div
           style={{
-            fontFamily: FONT, fontWeight: 900, fontSize: 58, color: INK, letterSpacing: 3,
+            fontFamily: FONT, fontWeight: 900, fontSize: 58, color: text, letterSpacing: 3,
             opacity: titleS, transform: `translateY(${(1 - titleS) * 20}px)`,
           }}
         >
@@ -49,7 +58,7 @@ export default function EndCard() {
         <div
           style={{
             display: "flex", alignItems: "center", gap: 18,
-            background: ACCENT, color: "#FFFFFF", fontFamily: FONT, fontWeight: 900, fontSize: 42,
+            background: accent, color: "#FFFFFF", fontFamily: FONT, fontWeight: 900, fontSize: 42,
             padding: "24px 48px", borderRadius: 26, boxShadow: "0 12px 0 rgba(0,0,0,0.22)",
             opacity: btnS, transform: `scale(${interpolate(btnS, [0, 1], [0.7, 1]) * pulse})`,
           }}
@@ -58,7 +67,7 @@ export default function EndCard() {
         </div>
         <div
           style={{
-            fontFamily: FONT, fontWeight: 900, fontSize: 58, color: INK,
+            fontFamily: FONT, fontWeight: 900, fontSize: 58, color: text,
             textAlign: "center",
             opacity: btnS, transform: `translateY(${(1 - btnS) * 20}px)`,
           }}

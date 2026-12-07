@@ -24,9 +24,11 @@ Ce fichier décrit comment produire les vidéos du projet **Chrono IA** (chaîne
 - Objectif à terme : tout automatiser sauf la validation (rendu nocturne sur le serveur → notification téléphone → bouton "Publier" dans la vidéothèque). Tant que ce n'est pas en place, chaque sortie passe par une validation manuelle.
 
 ## Passerelle obligatoire avant production : LLM Council
-Avant d'écrire ou de mettre à jour un `beats.json`, un `captions.json`, ou de lancer un rendu Remotion pour un nouvel épisode, le script/plan de cet épisode doit d'abord être soumis au LLM Council (`consult_council`) pour relecture et validation. Cette étape a lieu **avant** la production, jamais après.
+Avant d'écrire ou de mettre à jour un `beats.json`, de bâtir une composition, ou de lancer un rendu Remotion pour un nouvel épisode, le script/plan de cet épisode doit d'abord être soumis au LLM Council (`consult_council`) pour relecture et validation. Cette étape a lieu **avant** la production, jamais après. Elle couvre les décisions éditoriales et structurelles — script, composition, rendu.
 
-Ne pas sauter cette étape, même pour un rendu de test rapide. Si on te demande de rendre un nouvel épisode et qu'aucune validation du Council n'est enregistrée pour son script, arrête-toi et demande cette validation avant de continuer.
+`captions.json` n'en fait pas partie : c'est une dérivation mécanique d'une voix déjà approuvée (transcription `faster-whisper`, corrigée mot à mot contre le script existant), pas une décision. Lancer ou relancer une transcription ne demande pas de passage par le Council.
+
+Ne pas sauter cette étape pour le script, la composition ou le rendu, même pour un test rapide. Si on te demande de rendre un nouvel épisode et qu'aucune validation du Council n'est enregistrée pour son script, arrête-toi et demande cette validation avant de continuer.
 
 ## Pipeline technique
 1. **Script/texte** : généré (modèle local via Ollama ou Claude), voix masculine en français (version privilégiée : v3 produite sur le serveur).

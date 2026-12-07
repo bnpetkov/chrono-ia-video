@@ -1,6 +1,12 @@
 node_modules/
+.venv-whisper/
 out/
 public/voice/
 public/captures/
 .tmp-*
 .tmp-words/
+
+# YouTube upload credentials (real files live in ~/.config/chrono-ia/)
+client_secret.json
+token.json
+*.token
