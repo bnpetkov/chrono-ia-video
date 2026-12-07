@@ -17,6 +17,7 @@ import {
 // shortcut: Captions is wired to m1's own captions.json, not a prop; give it
 // a captions-array argument when module 2 actually needs this shared file.
 import captions from "../videos/apprendre-claude-m1/captions.json";
+import { groupCaptionWords } from "./caption-grouping";
 
 export const FONT = "ChronoMontserrat";
 export const INK = "#111111";
@@ -140,29 +141,16 @@ export function Header({ week, episode, hideFrom }: { week: number; episode: num
 }
 
 type Word = { text: string; start: number; end: number };
-type Chunk = { words: Word[]; end: number };
 
-const CHUNKS: Chunk[] = (() => {
-  const words = (captions as { text: string; startMs: number; endMs: number }[]).map((w) => ({
+const CHUNKS = groupCaptionWords(
+  (captions as { text: string; startMs: number; endMs: number }[]).map((w) => ({
     text: w.text.trim(),
     start: w.startMs,
     end: w.endMs,
-  }));
-  const chunks: Chunk[] = [];
-  let cur: Word[] = [];
-  for (let i = 0; i < words.length; i++) {
-    cur.push(words[i]);
-    const next = words[i + 1];
-    const gap = next ? next.start - words[i].end : Infinity;
-    const endsSentence = /[.!?,]$/.test(words[i].text);
-    if (!next || cur.length >= 3 || gap > 400 || endsSentence) {
-      const end = next ? next.start : words[i].end + 500;
-      chunks.push({ words: cur, end });
-      cur = [];
-    }
-  }
-  return chunks;
-})();
+  })),
+  (w: Word) => w.start,
+  (w: Word) => w.end,
+);
 
 export const CAPTION_TOP = 1230;
 
